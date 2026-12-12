@@ -61,6 +61,8 @@ html
                     each item in projects
                         li(class=(title===item.title? "active" : "")): a(href=item.href) #{item.title}
 
+                    li.divider(class=(title==='INFORMATION'? "active" : "")): a(href="/info.html") INFORMATION
+
 
             #page-content-wrapper.container-fluid
                 .content

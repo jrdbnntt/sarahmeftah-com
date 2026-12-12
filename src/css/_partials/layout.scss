@@ -1,4 +1,5 @@
-body, html {
+body,
+html {
     width: 100%;
     height: 100%;
     background-color: $base-background;
@@ -27,6 +28,7 @@ body, html {
     padding-bottom: $base-padding;
     width: 100%;
     max-width: $base-art-maxThumbWidth;
+    font-size: $base-fontSize;
 
     p {
         font-size: $base-fontSize;
@@ -38,6 +40,67 @@ body, html {
     }
 
     h1:first-child {
-      margin-top: 0;
+        margin-top: 0;
+    }
+
+    .contact {
+        text-align: right;
+        margin-bottom: 5em;
+
+        p {
+            margin-bottom: 1.5em;
+        }
+    }
+
+    .bio {
+        margin-bottom: 4em;
+        max-width: 275px;
+        text-align: justify;
+    }
+
+    .cv-section {
+        margin-bottom: 2em;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    .cv-heading {
+        font-size: $base-fontSize;
+        font-weight: normal;
+        margin: 0 0 0.75em 0;
+    }
+
+    .cv-group {
+        display: grid;
+        grid-template-columns: 4em 1fr;
+        column-gap: 1em;
+        margin-bottom: 1em;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    .cv-entries>div {
+        margin-bottom: 0.25em;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    .cv-clients a {
+        display: block;
+        width: fit-content;
+        font-weight: bold;
+        margin-bottom: 0.25em;
+        transition: opacity 0.15s ease;
+
+        &:hover {
+            text-decoration: underline;
+            opacity: 0.7;
+        }
     }
 }
