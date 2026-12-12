@@ -1,24 +1,24 @@
-
 .art-horizontal {
-    display: block;
-    white-space: nowrap;
+  display: block;
+  white-space: nowrap;
 
-    .art-thumb {
-        display: inline-block;
-        padding-right: $art-margin;
+  .art-thumb {
+    display: inline-block;
+    padding-right: $art-margin;
 
-        &:last-child {
-          padding-right: 0;
-        }
+    &:last-child {
+      padding-right: 0;
     }
+  }
 }
-.art-vertical {
-    display: block;
 
-    .art-thumb {
-        display: block;
-        padding-bottom: $art-margin;
-    }
+.art-vertical {
+  display: block;
+
+  .art-thumb {
+    display: block;
+    padding-bottom: $art-margin;
+  }
 
 
 }
@@ -30,12 +30,13 @@
 }
 
 .art-cover {
-  max-height: 85vh;
+  width: 100%;
+  max-width: 1200px;
 }
 
 
 .art-cover-container {
-    position: relative;
+  position: relative;
 }
 
 .art-bio-container {

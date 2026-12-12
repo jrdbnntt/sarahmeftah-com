@@ -130,8 +130,8 @@ gulp.task('img:generate:cover', function copyImageCoverToBuild() {
   var imageResize = require('gulp-image-resize')
   return gulp.src(dirs.cloud + '/img/front_page.jpg', { encoding: false })
     .pipe(imageResize({
-      // width: 3500,
-      height: 1100,
+      width: 1500,
+      // height: 1100,
       crop: false,
       upscale: false,
       quality: 1,
