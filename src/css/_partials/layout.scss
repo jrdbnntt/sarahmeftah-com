@@ -74,7 +74,7 @@ html {
 
     .cv-group {
         display: grid;
-        grid-template-columns: 4em 1fr;
+        grid-template-columns: 4em minmax(0, 1fr);
         column-gap: 1em;
         margin-bottom: 1em;
 
