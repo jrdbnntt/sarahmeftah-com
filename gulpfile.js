@@ -143,7 +143,18 @@ gulp.task('img:copy:projectOriginals', function copyImageOriginalsToBuild() {
   var rename = require('gulp-rename')
   return gulp.src([
     dirs.cloud + '/img/originals/projects/**/*.jpg',
-    dirs.cloud + '/img/originals/projects/**/*.png'
+    dirs.cloud + '/img/originals/projects/**/*.png',
+    dirs.cloud + '/img/originals/projects/**/*.gif'
+  ], { encoding: false })
+    .pipe(rename(function (path) {
+      path.basename = path.basename.replace(/\s/g, '_').toLowerCase()
+    }))
+    .pipe(gulp.dest(dirs.build + '/img/originals/projects/'))
+})
+gulp.task('img:copy:projectGifs', function copyProjectGifsToBuild() {
+  var rename = require('gulp-rename')
+  return gulp.src([
+    dirs.cloud + '/img/originals/projects/**/*.gif'
   ], { encoding: false })
     .pipe(rename(function (path) {
       path.basename = path.basename.replace(/\s/g, '_').toLowerCase()
@@ -160,6 +171,7 @@ gulp.task('img', gulp.parallel(
   // 'img:copy:projectOriginals',
   'img:generate:cover',
   'img:generate:projectThumbnails',
+  'img:copy:projectGifs',
   'img:copy:linkPreview'
 ))
 

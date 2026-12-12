@@ -18,6 +18,85 @@ locals.getTitle = function (subtitle) {
 
 // Order defined is the same as nav order
 locals.projects = {
+  'memory_palace': {
+    title: 'memory palace',
+    imageRootSrc: 'memory_palace',
+    href: '/projects/memory_palace.html',
+    images: [
+      { src: 'image1.gif' },
+      { src: 'image2.gif' }
+    ]
+  },
+
+  'edenscape': {
+    title: 'Edenscape',
+    imageRootSrc: 'edenscape',
+    href: '/projects/edenscape.html',
+    images: [
+      { src: 'image1.jpg' },
+      { src: 'image2.jpg' }
+    ]
+  },
+
+  'america_dreaming': {
+    title: 'America, Dreaming',
+    imageRootSrc: 'america_dreaming',
+    href: '/projects/america_dreaming.html',
+    images: [
+      { src: 'image1.jpg' },
+      { src: 'image2.jpg' },
+      { src: 'image3.jpg' },
+      { src: 'image4.jpg' },
+      { src: 'image5.jpg' },
+      { src: 'image6.jpg' },
+      { src: 'image7.jpg' },
+      { src: 'image8.jpg' },
+      { src: 'image9.jpg' },
+      { src: 'image10.jpg' },
+      { src: 'image11.jpg' },
+      { src: 'image12.jpg' },
+      { src: 'image13.jpg' },
+      { src: 'image14.jpg' },
+      { src: 'image15.jpg' },
+      { src: 'image16.jpg' },
+      { src: 'image17.jpg' },
+      { src: 'image18.jpg' },
+      { src: 'image19.jpg' },
+      { src: 'image20.jpg' },
+    ]
+  },
+
+  'the_suffering': {
+    title: 'The Suffering',
+    imageRootSrc: 'the_suffering',
+    href: '/projects/the_suffering.html',
+    images: [
+      { src: 'image1.jpg' },
+      { src: 'image2.jpg' },
+      { src: 'image3.jpg' },
+      { src: 'image4.jpg' },
+      { src: 'image5.jpg' },
+      { src: 'image6.jpg' },
+      { src: 'image7.jpg' },
+      { src: 'image8.jpg' },
+      { src: 'image9.jpg' },
+      { src: 'image10.jpg' },
+    ]
+  },
+
+  'tropics': {
+    title: 'Tropics',
+    imageRootSrc: 'tropics',
+    href: '/projects/tropics.html',
+    images: [
+      { src: 'image1.jpg' },
+      { src: 'image2.jpg' },
+      { src: 'image3.jpg' },
+      { src: 'image4.jpg' },
+      { src: 'image5.jpg' },
+    ]
+  },
+
   'cul_de_sac': {
     title: 'cul de sac',
     imageRootSrc: 'cul_de_sac',
