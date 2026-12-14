@@ -66,24 +66,6 @@ locals.projects = {
     ]
   },
 
-  'the_suffering': {
-    title: 'The Suffering',
-    imageRootSrc: 'the_suffering',
-    href: '/projects/the_suffering.html',
-    images: [
-      { src: 'image1.jpg' },
-      { src: 'image2.jpg' },
-      { src: 'image3.jpg' },
-      { src: 'image4.jpg' },
-      { src: 'image5.jpg' },
-      { src: 'image6.jpg' },
-      { src: 'image7.jpg' },
-      { src: 'image8.jpg' },
-      { src: 'image9.jpg' },
-      { src: 'image10.jpg' },
-    ]
-  },
-
   'tropics': {
     title: 'Tropics',
     imageRootSrc: 'tropics',
@@ -182,16 +164,8 @@ locals.projects = {
       { src: 'new_landscapes_8.jpg' },
       { src: 'new_landscapes_9.jpg' }
     ]
-  },
-
-  '2013-2017': {
-    title: '2013-2017',
-    imageRootSrc: '2013-2017',
-    href: '/projects/2013-2017.html',
-    images: [
-      { src: 'image_scroll.jpg' }
-    ]
   }
+
 }
 
 locals.og = {
